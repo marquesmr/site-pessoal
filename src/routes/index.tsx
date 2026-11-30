@@ -270,8 +270,8 @@ function Projects({ index, featured, rest }: { index: string; featured: Project[
         }
       />
       <div className="grid gap-12 pt-10 md:grid-cols-2 md:gap-x-10 md:gap-y-16">
-        {featured.map((project, index) => (
-          <article key={project.id} className={index % 2 === 1 ? "md:mt-16" : ""}>
+        {featured.map((project) => (
+          <article key={project.id}>
             <div className="group relative overflow-hidden border border-line bg-paper-2">
               <img
                 src={project.image || "/work/mesa.jpg"}
